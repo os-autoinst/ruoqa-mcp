@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.4](https://github.com/os-autoinst/ruoqa-mcp/compare/v0.7.3...v0.7.4) - 2026-12-08
+
+### Other
+
+- *(deps)* update lockfile and fix cargo-deny failures
+- *(deps)* bump rust from `8d0e82a` to `18f9769`
+
 ## [0.7.3](https://github.com/os-autoinst/ruoqa-mcp/compare/v0.7.2...v0.7.3) - 2026-11-24
 
 ### Other
