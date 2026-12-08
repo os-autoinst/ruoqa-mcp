@@ -29,12 +29,13 @@ ignore = [
 [bans]
 # Duplicate major versions forced by transitive deps that haven't converged
 # yet (e.g. jni/system-configuration still on old windows-sys/core-foundation,
-# rust-ini still on old hashbrown/getrandom via ordered-multimap, syn 2 vs 3
+# rust-ini still on old hashbrown via ordered-multimap, syn 2 vs 3
 # during the ecosystem's migration). None are fixable via `cargo update`
 # alone; skip the older side so genuinely new duplicates still get flagged.
 skip = [
   { crate = "core-foundation@0.9.4", reason = "system-configuration 0.7 lags rustls-platform-verifier's core-foundation 0.10" },
-  { crate = "getrandom@0.2.17", reason = "rust-ini's ordered-multimap/dlv-list lag the rest of the tree" },
   { crate = "hashbrown@0.14.5", reason = "rust-ini's ordered-multimap lags indexmap's hashbrown 0.17" },
   { crate = "syn@2.0.119", reason = "several proc-macro crates haven't migrated to syn 3 yet" },
+  { crate = "windows-link@0.2.1", reason = "anstyle-query/anstyle-wincon (via clap) moved to windows-sys 0.101 ahead of the rest of the tree" },
+  { crate = "windows-sys@0.61.2", reason = "errno/signal-hook-registry/tempfile still on 0.61; clap's anstyle crates are on 0.101" },
 ]
